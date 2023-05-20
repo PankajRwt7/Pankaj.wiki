@@ -1,0 +1,9 @@
+Congressman [Rahul Gandhi](https://futureboxmedia.com/) today criticized Prime Minister Narendra Modi for what he said was a pressure tactic to silence him and other opposition voices using central institutions.  Mr. Gandhi was detained by the  Enforcement Branch for money laundering in June for nearly 50 hours over five days. His mother and  Congress leader Sonia Gandhi were also questioned by a central money-laundering agent linked to the National Herald. 
+ 
+“If you're talking about the National Herald, it's all  about bullying. Narendra Modi and Amit Shah think that with a little pressure we will calm down. But we won't. Whatever Narendra Modi and Amit Shah do against democracy, we will survive," Gandhi told reporters today as members of  Congress prepare to meet to discuss their strategy after. when the Executive Directorate sealed the India Youth Office in Delhi on matters relating to the National Herald. 
+ 
+When asked by reporters about the BJP's threat  that he would be left behind by "There's nowhere to run", Mr. Gandhi replied: "Who talks about running? It's everyone talking about running? We will not be intimidated. We are [Not Afraid of Narendra Modi](https://futureboxmedia.com/), do whatever we want. I will continue to do my job, which is to protect democracy, to maintain harmony in this country. " 
+ 
+In June and July, Rahul Gandhi and Sonia Gandhi appeared to have faced hundreds of questions from the  Enforcement Branch about their involvement with the National Newspaper Herald and Young Indian PVT Ltd. 
+ 
+The National Herald case involves young Indians taking over the newspaper linked to Ltd. In complaints filed with the Delhi High Court, BJP leader Subramanian Swamy accused Sonia Gandhi, Rahul Gandhi and others of conspiring to misuse funds. 
