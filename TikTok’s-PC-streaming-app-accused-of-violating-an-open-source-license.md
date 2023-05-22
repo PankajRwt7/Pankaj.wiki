@@ -1,0 +1,5 @@
+Streamlabs is not the only company inspired by the Open Broadcasting Software (OBS) project. According to the protocol,  business development manager Ben Torell claims to have "clear evidence" that Tiktok violates the open source GNU General Public License (aka GPL) with its new live studio software. The Windows [Live Streaming ](https://storyleafs.com/) app is said to have used  code from  Studio OBS and other open sources, but Tiktok does not share the code under the terms of the GPL. 
+ 
+Live Studio aims to provide the features and quality  you normally get from live streaming services like Twitch, such as game capture and overlays. Tiktok told TechCrunch it's only available to a small number of users in some Western markets,  but that's not the case in that licensing dispute.  We  asked for feedback on [Tiktok](https://storyleafs.com/). 
+
+However, this does not necessarily lead to testing. Torell stressed that the OBS project responds to GPL violations in "good faith" and will happily work with Tiktok as long as it is license compliant. Along with that, Tiktok said it has not resolved OBS' concerns at the time of this writing — the dispute is not over yet.
