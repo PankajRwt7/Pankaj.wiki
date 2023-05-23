@@ -1,0 +1,9 @@
+Excursionists must carry large particulars with them so they frequently sweat produce an unwelcome smell. So numerous people want to [use scents](https://storyleafs.com/) that have a affable smell, to ameliorate their mood, and produce a positive print on the people around them. Lancome is one of the most popular luxury brands in the world, and its incense is veritably popular throughout the world. numerous incense suckers in Singapore want to protect at Lancome online because it's accessible for them, they do n’t need to spend time visiting shops and lower prices. Some factors that must be considered when buying online incense are bandied below. 
+ 
+## incense composition 
+ 
+Each incense has a different odor that will make it unique. scents are formulated combining essential canvases forming from colorful flowers, spices, spices and fruits. Indeed though smelling incense is the stylish way to decide whether it’s the right incense, for buyers buying online incense, the dealer determines the right composition so that the buyer can decide whether it's suitable. incense merchandisers will generally determine the top notes, middle notes and introductory notes for incense. He'll also determine openings or alleviation for incense. 
+ 
+### PARFUM NOTE 
+ 
+utmost of the popular [luxury scents ](https://storyleafs.com/) from Lancome have a note of the fruit. further affordable scents have the top notes of Litchi Fruity and Pear are also used for the top notes. Jasmine is used in a middle note for utmost of the incense. Other accoutrements used in incense are Turkish roses, magnolia, gusto, and pepper. Some further popular scents also have sliced odors and affable orange flowers. Cedar Wood and Musk are extensively used for introductory records of further affordable scents while the heart patchouli is the introductory note used in decoration incense 
